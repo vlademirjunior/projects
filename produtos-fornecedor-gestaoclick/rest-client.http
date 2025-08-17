@@ -1,0 +1,30 @@
+### Obter fornecedores  
+GET https://api.beteltecnologia.com/fornecedores?nome=Sem
+Content-Type: application/json  
+access-token: b9f4ef03663f84db96798dfc86478faee8489af0
+secret-access-token: 77e5532e64cca2c7749745d4b0be865949448b16  
+
+
+### Obter grupo de produtos  
+GET https://api.beteltecnologia.com/grupos_produtos
+Content-Type: application/json  
+access-token: b9f4ef03663f84db96798dfc86478faee8489af0
+secret-access-token: 77e5532e64cca2c7749745d4b0be865949448b16  
+
+
+### Atualizar forncedor em produto
+PUT https://api.beteltecnologia.com/produtos/72869630
+Content-Type: application/json  
+access-token: b9f4ef03663f84db96798dfc86478faee8489af0
+secret-access-token: 77e5532e64cca2c7749745d4b0be865949448b16  
+
+{
+    "nome": "VALOR TOTAL Fornecedor",
+    "codigo_interno": "2038329338700",
+    "valor_custo": "0.00",
+    "fornecedores": [
+      {
+        "fornecedor_id": "3619354"
+      }
+    ]
+}
